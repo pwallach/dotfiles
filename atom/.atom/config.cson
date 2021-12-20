@@ -66,8 +66,7 @@
       "nucleon-dark-syntax"
     ]
   editor:
-    fontFamily: "SF Mono Ligaturized, Menlo, Consolas, DejaVu Sans Mono, monospace"
-    fontSize: 15
+    fontFamily: "JetBrains Mono, Menlo, Consolas, DejaVu Sans Mono, monospace"
     invisibles: {}
     scrollPastEnd: true
     showIndentGuide: true
