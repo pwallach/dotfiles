@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+
+source "$(asdf direnv hook asdf)"
+
+test -f ".env" && dotenv
