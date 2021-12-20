@@ -4,10 +4,10 @@ matches:
     replace: "Payson Wallach"
 
   - trigger: ":uname"
-    replace: "paysonwallach"
+    replace: "pwallach"
 
   - trigger: ":email"
-    replace: "EMAIL"
+    replace: "payson.wallach@pix4d.com"
 
   - trigger: ":date"
     replace: "{{mydate}}"
