@@ -92,7 +92,6 @@
       autopep8:
         enabled: false
       pydocstyle:
-        enabled: true
         ignore: [
           "D100"
           "D202"
