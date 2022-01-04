@@ -107,7 +107,7 @@
       rope_completion:
         enabled: true
       yapf:
-        enabled: true
+        enabled: false
   "linter-ui-default":
     showPanel: true
   minimap:
