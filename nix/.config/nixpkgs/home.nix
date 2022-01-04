@@ -16,6 +16,7 @@ with pkgs;
     pkgs.exa
     pkgs.grex
     pkgs.procs
+    pkgs.python39Packages.coverage
     pkgs.ripgrep
     pkgs.sd
     pkgs.tealdeer
