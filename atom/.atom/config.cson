@@ -102,6 +102,8 @@
           "D407"
           "D413"
         ]
+      pyflakes:
+        enabled: false
       rope_completion:
         enabled: true
       yapf:
