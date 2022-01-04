@@ -10,6 +10,7 @@ with pkgs;
 
   # Packages that should be installed to the user profile.
   home.packages = [
+    pkgs.asdf-vm
     pkgs.bandwhich
     pkgs.delta
     pkgs.du-dust
