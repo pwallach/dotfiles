@@ -90,6 +90,9 @@
     pylsPlugins:
       autopep8:
         enabled: false
+      jedi_definition:
+        follow_builtin_imports: true
+        follow_imports: true
       pydocstyle:
         ignore: [
           "D100"
