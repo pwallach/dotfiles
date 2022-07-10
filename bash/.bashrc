@@ -116,8 +116,6 @@ if ! shopt -oq posix; then
   fi
 fi
 
-. "$HOME/.asdf/asdf.sh"
-
 # keep this at the end
 if [[ $(ps --no-header --pid=$PPID --format=cmd) != "fish" && -z ${BASH_EXECUTION_STRING} ]]
 then
